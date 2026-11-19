@@ -19,6 +19,14 @@
 	This directory contains
 	markdown-embedded media files.
 
+./docs/assets/lain.png
+
+	This file was obtained from the image
+	sharing website imgur.com. I use it as
+	the leading image in the readme file to
+	entice the reader.
+	Source: https://imgur.com/eeHqyyp
+
 ./docs/guides/
 
 	This directory contains tutorials and
