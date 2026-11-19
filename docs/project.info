@@ -1,0 +1,141 @@
+# FILENAME: project.info
+# AUTHOR: Zachary Krepelka
+# DATE: Tuesday, January 6th, 2026
+# ABOUT: documentation per file and per directory
+# ORIGIN: https://github.com/zachary-krepelka/dotfiles.git
+# UPDATED: Thursday, December 17th, 2026 at 7:23 PM
+
+./docs/
+
+	This directory contains documentation
+	written in GitHub Flavored Markdown.
+	Readme-adjacent files are stored
+	immediately under this directory, while
+	more granular documentation files are
+	stored in subdirectories.
+
+./docs/assets/
+
+	This directory contains
+	markdown-embedded media files.
+
+./docs/guides/
+
+	This directory contains tutorials and
+	guides on a variety of subject matter.
+	These are for my own future reference.
+
+./docs/inventory/
+
+	This directory contains itemized lists
+	of assets. These are things I own, use,
+	or am aware of.
+
+./docs/inventory/package-lists/
+
+	Each file in this directory is named
+	after a package manager and contains
+	line-delimited identifiers recognized by
+	that package manager. These are not
+	necessarily meant to reconstruct a
+	system since they note packages above
+	and beyond what is desirable for a base
+	installation. Instead, this directory
+	serves as a comprehensive record of
+	every software package I have felt worth
+	noting.
+
+./docs/inventory/hardware.md
+
+	This file catalogs the devices I own,
+	e.g., desktops, laptops, and routers.
+
+./docs/inventory/software.md
+
+	This file documents my software
+	preferences per category. It is a
+	non-comprehensive list of the software I
+	use most often.
+
+./docs/runbooks/
+
+	Each markdown file in this directory
+	corresponds to a program and documents
+	the life cycle of that program.
+	Particularly, each file corresponds to
+	one of my GNU stow packages for a
+	program and documents the steps required
+	to install, configure, operate,
+	maintain, and teardown that program
+	above and beyond merely stowing its
+	package.
+
+./docs/README.md
+
+	You should read this! GitHub renders
+	this file on the repository home page.
+	It may also be read as is in a pager.
+
+./docs/project.info
+
+	This file documents what every file and
+	directory in this repository is for. It
+	is an input to the Unix tree command,
+	although it may be viewed by itself.
+
+./scripts/
+
+	This directory contains self-authored
+	scripts which I maintain here in
+	addition to my dotfiles.
+
+./scripts/kit/
+
+	This directory contains everyday utility
+	scripts used for a variety of general
+	purposes. These *inhabit* the
+	environment.
+
+./scripts/kit/cold/
+
+	These are used occasionally.
+
+./scripts/kit/hot/
+
+	These are used routinely and available
+	on path for quick access.
+
+./scripts/rig/
+
+	This directory contains infrastructural
+	scripts which pertain to the operation
+	of this repository itself, e.g.,
+	installers and bootstrappers. These
+	*assemble* the environment.
+
+./settings/
+
+	This directory contains units of
+	configuration packaged per piece of
+	software.
+
+./settings/system-wide/
+
+	This directory contains system-wide
+	configuration packages which should be
+	deployed relative to the root directory
+	using GNU Stow.
+
+./settings/user-specific/
+
+	This directory contains user-specific
+	configuration packages which should be
+	deployed relative to the user's $HOME
+	directory using GNU Stow.
+
+./makefile
+
+	I am using make as a task runner. This
+	file sits at the root of the repository
+	for unscoped path access.
+
