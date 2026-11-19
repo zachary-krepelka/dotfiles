@@ -1,0 +1,118 @@
+# FILENAME: project.info
+# AUTHOR: Zachary Krepelka
+# DATE: Tuesday, January 6th, 2026
+# ABOUT: documentation per file and per folder
+# ORIGIN: https://github.com/zachary-krepelka/dotfiles.git
+# UPDATED: Wednesday, December 2nd, 2026 at 4:43 AM
+
+./docs/
+
+	This directory contains documentation.
+
+./docs/guides/
+
+	This directory contains tutorials and
+	guides on a variety of subject matter.
+	These are for my own future reference.
+
+./docs/images/
+
+	This directory contains
+	markdown-embedded images.
+
+./docs/inventory/
+
+	This directory contains itemized lists
+	of assets. These are things I own, use,
+	or am aware of.
+
+./docs/inventory/package-lists/
+
+	Each file in this directory is named
+	after a package manager and contains
+	line-delimited identifiers recognized by
+	that package manager. These are not
+	necessarily meant to reconstruct a
+	system, since they note packages above
+	and beyond what is desirable for a base
+	installation. Instead, this directory
+	serves as a comprehensive record of
+	every software package I have felt worth
+	noting.
+
+./docs/inventory/hardware.md
+
+	This file catalogs the devices I own,
+	e.g., desktops, laptops, and routers.
+
+./docs/inventory/software.md
+
+	This file documents my software
+	preferences per category. It is a
+	non-comprehensive list of the software I
+	use most often.
+
+./docs/tools/
+
+	Each markdown file in this folder
+	corresponds to a tool and documents the
+	setup, usage, and teardown of that tool
+	on a newly-installed system.
+	Particularly, each file corresponds to
+	one of my GNU stow packages for a tool
+	and documents the steps required to
+	install and configure that tool above
+	and beyond merely stowing its package.
+
+./docs/README.md
+
+	You should read this! GitHub renders
+	this file on the repository home page.
+	It may also be read as is in a pager.
+
+./docs/project.info
+
+	This file documents what every file and
+	directory in this repository is for. It
+	is an input to the Unix tree command,
+	although it may be viewed by itself.
+
+./packs/
+
+	This directory contains units of
+	configuration packaged per piece of
+	software.
+
+./packs/system-wide/
+
+	This directory contains system-wide
+	configuration packages which should be
+	deployed relative to the root directory
+	using GNU Stow.
+
+./packs/user-specific/
+
+	This directory contains user-specific
+	configuration packages which should be
+	deployed relative to the user's $HOME
+	directory using GNU Stow.
+
+./utils/
+
+	This directory contains
+	post-installation utility scripts.
+
+./utils/cold/
+
+	These are used occasionally.
+
+./utils/hot/
+
+	These are used routinely and available
+	on path for quick access.
+
+./makefile
+
+	I am using make as a task runner. This
+	file sits at the root of the repository
+	for unscoped path access.
