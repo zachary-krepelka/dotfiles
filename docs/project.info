@@ -53,6 +53,14 @@
 	every software package I have felt worth
 	noting.
 
+./docs/inventory/package-lists/pacman.list
+
+	system packages
+
+./docs/inventory/package-lists/paru.list
+
+	community packages
+
 ./docs/inventory/hardware.md
 
 	This file catalogs the devices I own,
