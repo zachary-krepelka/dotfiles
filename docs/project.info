@@ -86,6 +86,15 @@
 	above and beyond merely stowing its
 	package.
 
+./docs/CONTRIBUTING.md
+
+	Guising as a guide for prospective
+	contributors, this file is actually a
+	guide for myself! It documents my
+	development practices. Since this is a
+	personal dotfile repo, I suspect myself
+	to be the only contributor.
+
 ./docs/README.md
 
 	You should read this! GitHub renders
@@ -154,4 +163,3 @@
 	I am using make as a task runner. This
 	file sits at the root of the repository
 	for unscoped path access.
-
