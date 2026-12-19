@@ -3,7 +3,7 @@
 # DATE: Tuesday, January 6th, 2026
 # ABOUT: documentation per file and per directory
 # ORIGIN: https://github.com/zachary-krepelka/dotfiles.git
-# UPDATED: Thursday, December 17th, 2026 at 7:23 PM
+# UPDATED: Saturday, December 19th, 2026 at 3:40 AM
 
 ./docs/
 
@@ -26,46 +26,6 @@
 	the leading image in the readme file to
 	entice the reader.
 	Source: https://imgur.com/eeHqyyp
-
-./docs/inventory/
-
-	This directory contains itemized lists
-	of assets. These are things I own, use,
-	or am aware of.
-
-./docs/inventory/package-lists/
-
-	Each file in this directory is named
-	after a package manager and contains
-	line-delimited identifiers recognized by
-	that package manager. These are not
-	necessarily meant to reconstruct a
-	system since they note packages above
-	and beyond what is desirable for a base
-	installation. Instead, this directory
-	serves as a comprehensive record of
-	every software package I have felt worth
-	noting.
-
-./docs/inventory/package-lists/pacman.list
-
-	system packages
-
-./docs/inventory/package-lists/paru.list
-
-	community packages
-
-./docs/inventory/hardware.md
-
-	This file catalogs the devices I own,
-	e.g., desktops, laptops, and routers.
-
-./docs/inventory/software.md
-
-	This file documents my software
-	preferences per category. It is a
-	non-comprehensive list of the software I
-	use most often.
 
 ./docs/runbooks/
 
@@ -106,6 +66,44 @@
 ./docs/wiki/references/
 
 	information-oriented material
+
+./docs/wiki/references/package-lists/
+
+	Each file in this directory is named
+	after a package manager and contains
+	line-delimited identifiers recognized by
+	that package manager. These are not
+	necessarily meant to reconstruct a
+	system since they note packages above
+	and beyond what is desirable for a base
+	installation. Instead, this directory
+	serves as a comprehensive record of
+	every software package I have felt worth
+	noting.
+
+./docs/wiki/references/package-lists/pacman.list
+
+	system packages
+
+./docs/wiki/references/package-lists/paru.list
+
+	community packages
+
+./docs/wiki/references/stack/
+
+	What I'm using.
+
+./docs/wiki/references/stack/hardware.md
+
+	This file catalogs the devices I own,
+	e.g., desktops, laptops, and routers.
+
+./docs/wiki/references/stack/software.md
+
+	This file documents my software
+	preferences per category. It is a
+	non-comprehensive list of the software I
+	use most often.
 
 ./docs/wiki/tutorials/
 

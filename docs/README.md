@@ -111,7 +111,7 @@ These are organized into folders named `settings`, `docs`, and `scripts`
 respectively.  To learn more about the directory structure, the reader
 can issue the command `make tree` in the root of the cloned repository.
 To learn more about the software I use and hence configure, see my
-[software preferences document](./inventory/software.md).
+[software preferences document](./wiki/references/stack/software.md).
 
 ## Usage
 
