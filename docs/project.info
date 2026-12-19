@@ -27,12 +27,6 @@
 	entice the reader.
 	Source: https://imgur.com/eeHqyyp
 
-./docs/guides/
-
-	This directory contains tutorials and
-	guides on a variety of subject matter.
-	These are for my own future reference.
-
 ./docs/inventory/
 
 	This directory contains itemized lists
@@ -85,6 +79,37 @@
 	maintain, and teardown that program
 	above and beyond merely stowing its
 	package.
+
+./docs/wiki/
+
+	My digital garden for all things
+	computery. Content is organized
+	according to the Diátaxis framework.
+	              |
+	    TUTORIALS | HOW-TO-GUIDES
+	     learning | goals
+	              |
+	--------------+--------------
+	              |
+	understanding | information
+	  EXPLANATION | REFERENCE
+	              |
+
+./docs/wiki/explanations/
+
+	understanding-oriented material
+
+./docs/wiki/guides/
+
+	goal-oriented material
+
+./docs/wiki/references/
+
+	information-oriented material
+
+./docs/wiki/tutorials/
+
+	learning-oriented material
 
 ./docs/README.md
 
