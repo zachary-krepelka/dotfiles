@@ -3,7 +3,7 @@
 # DATE: Tuesday, January 6th, 2026
 # ABOUT: documentation per file and per directory
 # ORIGIN: https://github.com/zachary-krepelka/dotfiles.git
-# UPDATED: Saturday, December 19th, 2026 at 3:40 AM
+# UPDATED: Saturday, December 19th, 2026 at 11:23 PM
 
 ./docs/
 
@@ -108,6 +108,12 @@
 ./docs/wiki/tutorials/
 
 	learning-oriented material
+
+./docs/ARCHITECTURE.md
+
+	This file is a concise, high-level
+	blueprint for my dotfiles explaining how
+	the repository is structured and why.
 
 ./docs/CONTRIBUTING.md
 
