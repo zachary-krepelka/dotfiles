@@ -3,7 +3,7 @@
 # DATE: Tuesday, January 6th, 2026
 # ABOUT: documentation per file and per directory
 # ORIGIN: https://github.com/zachary-krepelka/dotfiles.git
-# UPDATED: Saturday, December 19th, 2026 at 11:23 PM
+# UPDATED: Monday, December 21st, 2026 at 5:01 PM
 
 ./docs/
 
@@ -129,6 +129,13 @@
 	You should read this! GitHub renders
 	this file on the repository home page.
 	It may also be read as is in a pager.
+
+./docs/ROADMAP.md
+
+	This file is an overview of where the
+	project is heading in the long term.
+	Think of this as a to-do list for
+	high-level architecture.
 
 ./docs/project.info
 
