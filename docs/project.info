@@ -3,7 +3,7 @@
 # DATE: Tuesday, January 6th, 2026
 # ABOUT: documentation per file and per directory
 # ORIGIN: https://github.com/zachary-krepelka/dotfiles.git
-# UPDATED: Monday, December 21st, 2026 at 11:34 PM
+# UPDATED: Monday, December 21st, 2026 at 11:47 PM
 
 ./docs/
 
@@ -64,7 +64,8 @@
 	This file is a flowchart diagram
 	showcasing a simple git workflow. It
 	intends to clarify why some of my
-	repositories track empty todo lists.
+	repositories (including this one) track
+	empty todo lists.
 
 ./docs/wiki/guides/
 
@@ -143,6 +144,10 @@
 	project is heading in the long term.
 	Think of this as a to-do list for
 	high-level architecture.
+
+./docs/TODO.md
+
+	This file is intentionally blank.
 
 ./docs/project.info
 
