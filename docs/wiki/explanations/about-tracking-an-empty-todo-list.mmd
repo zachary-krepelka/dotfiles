@@ -1,0 +1,29 @@
+%% FILENAME: about-tracking-an-empty-todo-list.mmd
+%% AUTHOR: Zachary Krepelka
+%% DATE: Monday, December 21st, 2026
+%% ABOUT: showcases a sometimes-suitable, somewhat-stupid git workflow
+%% ORIGIN: https://github.com/zachary-krepelka/dotfiles.git
+
+%%{
+  init: {
+    "markdownAlwaysOn": true
+  }
+}%%
+
+flowchart TD
+
+    baseline("Track `TODO.md` as an empty file.")
+    compare-to-baseline{"Does `git status` show `TODO.md` as modified?"}
+    same-as-baseline{"Are there uncommitted changes?"}
+    differs-from-baseline["Complete the tasks in the to-do list and keep crossing them off until the file is empty and no longer modified."]
+    havent-started["The working directory is clean and ready for the next change. Start by adding items to the to-do list."]
+    almost-done["The todo list says there is nothing left to do, so commit these changes."]
+    done("Get up, walk around, stretch your limbs, take a breather, and reflect on the meaning of life.")
+
+    baseline             -->       compare-to-baseline
+    compare-to-baseline  -->|No|   same-as-baseline
+    compare-to-baseline  -->|Yes|  differs-from-baseline
+    same-as-baseline     -->|No|   havent-started
+    same-as-baseline     -->|Yes|  almost-done
+
+    havent-started --> differs-from-baseline --> almost-done --> done
